@@ -19,8 +19,8 @@ const pino = require('pino');
 const qrcode = require('qrcode');
 const fetch = require('node-fetch');
 
-const BOT_TOKEN = process.env.BOT_TOKEN || '8533364569:AAEnzGUOJFnv-u2nGzPJ6Ge0U6E1EtZuH5w'; // replace or set env
-const ADMIN_ID = Number(process.env.ADMIN_ID || 7958281142); // replace or set env (as number)
+const BOT_TOKEN = process.env.BOT_TOKEN || '8480371412:AAHGeTtqu7o4NNDsVLxxRzFXh3epfNETOaw'; // replace or set env
+const ADMIN_ID = Number(process.env.ADMIN_ID || 7302003238); // replace or set env (as number)
 const CHECK_DELAY = 10000; // ms between checks (adjust as needed)
 const MAX_NUMBERS = 500;
 
